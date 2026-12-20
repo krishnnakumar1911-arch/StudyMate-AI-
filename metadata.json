@@ -1,0 +1,6 @@
+{
+  "name": "StudyMate AI",
+  "description": "An AI-powered study workspace with structured study guides, spaced-repetition flashcards, adaptive practice quizzes, focus timer, and a streaming Socratic tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
